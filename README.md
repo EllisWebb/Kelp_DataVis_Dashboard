@@ -80,7 +80,7 @@ The notebooks should be run in this order:
 
 - Jamil Ditter - [@jamilditter](github.com/jamilditter)
 
-- Travis St Peter []()
+- Travis St Peter [@TravisStPeterSU](github.com/TravisStPeterSU)
 
 ---
 
