@@ -63,7 +63,7 @@ Individual cleaned data sets can be located in the "cleaned_eda" code notebook u
 
 The notebooks should be run in this order:
 
-1.	1. [Kelp Data Visualization (Cleaning & EDA)](https://elliswebb.github.io/Kelp_DataVis_Dashboard/code/final_eda/Kelp_DataVis.html)
+1.	1. [Kelp Data Visualization](https://elliswebb.github.io/Kelp_DataVis_Dashboard/code/final_eda/Kelp_DataVis.html)
 
 ---
 
